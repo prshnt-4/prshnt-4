@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="248" viewBox="0 0 630 248" role="img">
+  <title>Smart EV Dynamic Pricing</title>
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="629" height="247" rx="18"/>
+    </clipPath>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#075985" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#075985" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#075985" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2');}
+
+    .appear { opacity: 0; animation: appear 12s ease-in-out infinite; }
+    .drop { opacity: 0; animation: drop 12s cubic-bezier(0.2, 0.8, 0.2, 1) infinite; }
+    .draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: draw 12s ease-in-out infinite; }
+    .sweep { opacity: 0; animation: sweep 12s ease-in-out infinite; }
+    .flip { transform-box: fill-box; transform-origin: center; animation: flip 12s ease-in-out infinite; }
+    .pulse { animation: pulse 12s steps(1, end) infinite; }
+    .fillbar { transform-box: fill-box; transform-origin: left center; animation: fillbar 12s ease-in-out infinite; }
+    @keyframes appear {
+      0% { opacity: 0; }
+      30.00% { opacity: 1; }
+      83.33% { opacity: 1; }
+      90.83% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    @keyframes drop {
+      0% { opacity: 0; transform: translateY(-18px); }
+      30.00% { opacity: 1; transform: translateY(0); }
+      83.33% { opacity: 1; transform: translateY(0); }
+      90.83% { opacity: 0; transform: translateY(8px); }
+      100% { opacity: 0; transform: translateY(8px); }
+    }
+    @keyframes draw {
+      0% { stroke-dashoffset: 1200; }
+      30.00% { stroke-dashoffset: 0; }
+      83.33% { stroke-dashoffset: 0; }
+      90.83% { stroke-dashoffset: 1200; }
+      100% { stroke-dashoffset: 1200; }
+    }
+    @keyframes sweep {
+      0%, 30.00% { opacity: 0; transform: translateX(-48px); }
+      38.00% { opacity: 0.28; }
+      75.33% { opacity: 0; transform: translateX(820px); }
+      100% { opacity: 0; }
+    }
+    @keyframes flip {
+      0% { transform: rotateY(90deg) scale(0.86); opacity: 0; }
+      30.00% { transform: rotateY(0deg) scale(1); opacity: 1; }
+      83.33% { transform: rotateY(0deg) scale(1); opacity: 1; }
+      90.83% { transform: rotateY(-70deg) scale(0.9); opacity: 0; }
+      100% { transform: rotateY(-70deg) scale(0.9); opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 83.33% { opacity: 1; }
+      85.33%, 100% { opacity: 0; }
+    }
+    @keyframes fillbar {
+      0% { transform: scaleX(0); }
+      30.00% { transform: scaleX(1); }
+      83.33% { transform: scaleX(1); }
+      90.83% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    @keyframes blink {
+      0%, 45% { opacity: 1; }
+      50%, 95% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    .cursor { animation: blink 1.2s steps(1, end) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .appear, .drop, .draw, .sweep, .flip, .pulse, .fillbar, .cursor, .morph {
+        animation: none !important;
+      }
+      .appear, .drop, .flip, .pulse, .fillbar { opacity: 1 !important; transform: none !important; }
+      .draw { stroke-dashoffset: 0 !important; }
+      .sweep { opacity: 0 !important; }
+      .cursor { opacity: 1 !important; }
+      .morph { fill: var(--to) !important; }
+    }
+  
+
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="629" height="247" rx="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <g clip-path="url(#cardClip)">
+    
+    <text x="24" y="42" fill="#0F172A" font-family="JetBrains Mono" font-size="18" font-weight="600" text-anchor="start" >Smart EV Dynamic Pricing</text>
+    <text x="24" y="72" fill="#475569" font-family="JetBrains Mono" font-size="12" font-weight="500" text-anchor="start" >Machine learning based EV charging demand prediction</text><text x="24" y="90" fill="#475569" font-family="JetBrains Mono" font-size="12" font-weight="500" text-anchor="start" >and dynamic pricing system.</text>
+    <rect x="24" y="132" width="12" height="12" rx="2.64" fill="#DA5B0B" />
+    <text x="44" y="142" fill="#0F172A" font-family="JetBrains Mono" font-size="12" font-weight="500" text-anchor="start" >Main language  Jupyter Notebook</text>
+    <rect x="24" y="174" width="136" height="22" rx="6" fill="#F8FAFC" /><text x="92" y="190" fill="#0F172A" font-family="JetBrains Mono" font-size="11" font-weight="500" text-anchor="middle" >Python</text><rect x="172" y="174" width="136" height="22" rx="6" fill="#F8FAFC" /><text x="240" y="190" fill="#0F172A" font-family="JetBrains Mono" font-size="11" font-weight="500" text-anchor="middle" >Machine Learning</text><rect x="320" y="174" width="136" height="22" rx="6" fill="#F8FAFC" /><text x="388" y="190" fill="#0F172A" font-family="JetBrains Mono" font-size="11" font-weight="500" text-anchor="middle" >Energy</text>
+    <rect x="602" y="20" width="10" height="10" rx="2.2" fill="#7DD3FC" class="appear" style="animation-delay: 0.000s"/><rect x="588" y="20" width="10" height="10" rx="2.2" fill="#0284C7" class="appear" style="animation-delay: 0.301s"/><rect x="574" y="20" width="10" height="10" rx="2.2" fill="#075985" class="appear" style="animation-delay: 0.602s"/><rect x="560" y="20" width="10" height="10" rx="2.2" fill="#E2E8F0" class="appear" style="animation-delay: 0.903s"/><rect x="546" y="20" width="10" height="10" rx="2.2" fill="#BAE6FD" class="appear" style="animation-delay: 1.204s"/><rect x="532" y="20" width="10" height="10" rx="2.2" fill="#7DD3FC" class="appear" style="animation-delay: 1.505s"/><rect x="602" y="34" width="10" height="10" rx="2.2" fill="#0284C7" class="appear" style="animation-delay: 1.807s"/><rect x="588" y="34" width="10" height="10" rx="2.2" fill="#075985" class="appear" style="animation-delay: 2.108s"/><rect x="574" y="34" width="10" height="10" rx="2.2" fill="#E2E8F0" class="appear" style="animation-delay: 2.409s"/><rect x="560" y="34" width="10" height="10" rx="2.2" fill="#BAE6FD" class="appear" style="animation-delay: 2.710s"/><rect x="546" y="34" width="10" height="10" rx="2.2" fill="#7DD3FC" class="appear" style="animation-delay: 3.011s"/><rect x="532" y="34" width="10" height="10" rx="2.2" fill="#0284C7" class="appear" style="animation-delay: 3.312s"/>
+  
+  </g>
+</svg>

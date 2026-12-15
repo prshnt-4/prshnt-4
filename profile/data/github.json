@@ -1,0 +1,152 @@
+{
+  "fetchedAt": "2026-12-15T15:54:14.111Z",
+  "username": "prshnt-4",
+  "source": "rest-unauthenticated",
+  "sample": false,
+  "available": true,
+  "reason": "GITHUB_TOKEN missing. Used public REST data only. Contribution calendar, last-year commits, pull requests and issues are unavailable.",
+  "user": {
+    "login": "prshnt-4",
+    "name": "Prashant Kumar",
+    "followers": 7,
+    "publicRepos": 11
+  },
+  "lifetime": {
+    "label": "Lifetime public account totals",
+    "publicRepos": 11,
+    "stars": 1,
+    "followers": 7,
+    "pullRequests": null,
+    "issues": null
+  },
+  "lastYear": {
+    "label": "Last 12 months",
+    "commits": null,
+    "pullRequests": null,
+    "issues": null,
+    "totalContributions": null
+  },
+  "languages": [
+    {
+      "name": "Jupyter Notebook",
+      "bytes": 1585185,
+      "color": "#DA5B0B"
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 744495,
+      "color": "#3178c6"
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 554417,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "Python",
+      "bytes": 58486,
+      "color": "#3572A5"
+    },
+    {
+      "name": "CSS",
+      "bytes": 32995,
+      "color": "#563d7c"
+    },
+    {
+      "name": "HTML",
+      "bytes": 2679,
+      "color": "#e34c26"
+    }
+  ],
+  "repos": [
+    {
+      "name": "prshnt-4",
+      "url": "https://github.com/prshnt-4/prshnt-4",
+      "description": null,
+      "stars": 0,
+      "language": null,
+      "languageColor": null
+    },
+    {
+      "name": "Deepfake-Detection",
+      "url": "https://github.com/prshnt-4/Deepfake-Detection",
+      "description": null,
+      "stars": 0,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "name": "floodtwin-iitr",
+      "url": "https://github.com/prshnt-4/floodtwin-iitr",
+      "description": null,
+      "stars": 0,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
+    },
+    {
+      "name": "Uni-Verse",
+      "url": "https://github.com/prshnt-4/Uni-Verse",
+      "description": "🚀 An AI-powered student platform to manage daily activities, organize projects, connect with peers, share achievements, and collaborate in one place. Plan smarter, build together, and grow as a community.",
+      "stars": 1,
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "name": "Vanprasthi-Jan-Jagriti-Abhiyan-Samiti",
+      "url": "https://github.com/prshnt-4/Vanprasthi-Jan-Jagriti-Abhiyan-Samiti",
+      "description": null,
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "name": "GauSeva",
+      "url": "https://github.com/prshnt-4/GauSeva",
+      "description": null,
+      "stars": 0,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
+    },
+    {
+      "name": "bingo",
+      "url": "https://github.com/prshnt-4/bingo",
+      "description": null,
+      "stars": 0,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
+    },
+    {
+      "name": "leadflow",
+      "url": "https://github.com/prshnt-4/leadflow",
+      "description": " Modern Lead Management Platform built with Next.js, TypeScript, MongoDB, and Auth.js.",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "name": "campus-ride-management-system",
+      "url": "https://github.com/prshnt-4/campus-ride-management-system",
+      "description": null,
+      "stars": 0,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
+    },
+    {
+      "name": "Smart-EV-Dynamic-Pricing",
+      "url": "https://github.com/prshnt-4/Smart-EV-Dynamic-Pricing",
+      "description": null,
+      "stars": 0,
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B"
+    },
+    {
+      "name": "Employee-mangment",
+      "url": "https://github.com/prshnt-4/Employee-mangment",
+      "description": null,
+      "stars": 0,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
+    }
+  ],
+  "calendar": []
+}

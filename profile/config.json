@@ -1,0 +1,184 @@
+{
+  "githubUsername": "prshnt-4",
+  "fullName": "Prashant Kumar",
+  "headerName": "PRASHANT",
+  "university": "Indian Institute of Technology Roorkee",
+  "degree": "B.Tech Energy Engineering",
+  "year": "Third Year",
+  "role": "Engineering Student & Software Developer",
+  "location": "India",
+  "interests": [
+    "Full-Stack Development",
+    "Artificial Intelligence and Machine Learning",
+    "Embedded Systems",
+    "Renewable Energy",
+    "Industrial Automation",
+    "Digital Twin Technology",
+    "Power Electronics"
+  ],
+  "about": [
+    "I am a third-year Energy Engineering undergraduate at IIT Roorkee, working at the intersection of engineering, software development and artificial intelligence.",
+    "I am an active developer of the CERA IIT Roorkee website."
+  ],
+  "currentWork": [
+    {
+      "title": "FloodTwin IITR",
+      "message": "Interactive 3D digital twin and flood simulation of IIT Roorkee campus"
+    },
+    {
+      "title": "Deepfake Detection",
+      "message": "AI-powered image and video manipulation detection"
+    },
+    {
+      "title": "Research stack",
+      "message": "Computer vision, GIS and simulation technologies"
+    }
+  ],
+  "experience": [
+    {
+      "title": "CERA IIT Roorkee Website",
+      "message": "Active developer of the CERA IIT Roorkee website"
+    },
+    {
+      "title": "Universal AC/DC Current Sensor",
+      "message": "STM32 instrumentation and PCB design"
+    },
+    {
+      "title": "Campus Ride Management System",
+      "message": "Backend developer for campus ride management"
+    },
+    {
+      "title": "Smart EV Dynamic Pricing",
+      "message": "Machine learning for EV charging demand and pricing"
+    },
+    {
+      "title": "Pumped Hydro and Wind Energy System",
+      "message": "Pumped hydro and wind energy system study"
+    },
+    {
+      "title": "Full-stack web applications",
+      "message": "Full-stack web application development"
+    },
+    {
+      "title": "Industrial automation",
+      "message": "Industrial automation using PLC and SCADA fundamentals"
+    }
+  ],
+  "social": {
+    "github": "https://github.com/prshnt-4",
+    "linkedin": "",
+    "instagram": "",
+    "email": "",
+    "portfolio": ""
+  },
+  "primaryStack": [
+    { "name": "Python", "slug": "python", "category": "Artificial Intelligence" },
+    { "name": "JavaScript", "slug": "javascript", "category": "Software Development" },
+    { "name": "TypeScript", "slug": "typescript", "category": "Software Development" },
+    { "name": "React", "slug": "react", "category": "Software Development" },
+    { "name": "Next.js", "slug": "nextdotjs", "category": "Software Development" },
+    { "name": "Node.js", "slug": "nodedotjs", "category": "Software Development" },
+    { "name": "Express.js", "slug": "express", "category": "Software Development" },
+    { "name": "MongoDB", "slug": "mongodb", "category": "Software Development" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss", "category": "Software Development" },
+    { "name": "Git", "slug": "git", "category": "Software Development" },
+    { "name": "PyTorch", "slug": "pytorch", "category": "Artificial Intelligence" },
+    { "name": "Scikit-learn", "slug": "scikitlearn", "category": "Artificial Intelligence" },
+    { "name": "MATLAB", "slug": "mathworks", "category": "Engineering and Simulation" },
+    { "name": "Simulink", "slug": "custom-simulink", "category": "Engineering and Simulation" },
+    { "name": "STM32", "slug": "stmicroelectronics", "category": "Embedded Systems and Automation" },
+    { "name": "KiCad", "slug": "kicad", "category": "Embedded Systems and Automation" }
+  ],
+  "secondarySkills": {
+    "Software Development": ["REST APIs", "GitHub", "Vite", "Postman"],
+    "Artificial Intelligence": ["NumPy", "Pandas"],
+    "Engineering and Simulation": ["ANSYS", "PVsyst", "Power Electronics"],
+    "Embedded Systems and Automation": ["PCB Design", "PLC Ladder Logic", "SCADA"]
+  },
+  "featuredProjects": [
+    {
+      "id": "project-1",
+      "name": "FloodTwin IITR",
+      "description": "Interactive 3D campus digital twin with geospatial mapping, terrain visualization and flood simulation.",
+      "tags": ["Three.js", "React", "GIS", "Simulation"],
+      "repo": "floodtwin-iitr"
+    },
+    {
+      "id": "project-2",
+      "name": "Deepfake Detection",
+      "description": "AI-powered image and video manipulation detection using pretrained computer vision models.",
+      "tags": ["Python", "PyTorch", "HuggingFace", "Computer Vision"],
+      "repo": "Deepfake-Detection"
+    },
+    {
+      "id": "project-3",
+      "name": "Smart EV Dynamic Pricing",
+      "description": "Machine learning based EV charging demand prediction and dynamic pricing system.",
+      "tags": ["Python", "Machine Learning", "Energy"],
+      "repo": "Smart-EV-Dynamic-Pricing"
+    },
+    {
+      "id": "project-4",
+      "name": "Campus Ride Management System",
+      "description": "Backend platform for campus transportation, ride management, authentication and booking.",
+      "tags": ["Node.js", "Express", "MongoDB", "REST API"],
+      "repo": "campus-ride-management-system"
+    }
+  ],
+  "additionalProjects": [
+    { "name": "Universal AC/DC Current Sensor", "repo": "" },
+    { "name": "CERA IIT Roorkee Website", "repo": "" },
+    { "name": "OutreachAI", "repo": "" },
+    { "name": "Leadflow", "repo": "leadflow" },
+    { "name": "Uni-Verse", "repo": "Uni-Verse" },
+    { "name": "P2P File Sharing", "repo": "" },
+    { "name": "Pumped Hydro and Wind Energy System", "repo": "" }
+  ],
+  "theme": {
+    "dark": {
+      "background": "#080F1C",
+      "card": "#0D1726",
+      "border": "#1E3048",
+      "text": "#E2E8F0",
+      "muted": "#94A3B8",
+      "squares": ["#111F32", "#123C69", "#1768AC", "#2196F3", "#22D3EE"],
+      "portrait": ["#111F32", "#0E2A4A", "#123C69", "#1768AC", "#1D88E5", "#2196F3", "#22D3EE"]
+    },
+    "light": {
+      "background": "#F8FAFC",
+      "card": "#F1F5F9",
+      "border": "#CBD5E1",
+      "text": "#0F172A",
+      "muted": "#475569",
+      "squares": ["#E2E8F0", "#BAE6FD", "#7DD3FC", "#0284C7", "#075985"],
+      "portrait": ["#E2E8F0", "#BAE6FD", "#7DD3FC", "#38BDF8", "#0284C7", "#0369A1", "#075985"]
+    },
+    "radius": 18,
+    "fontFamily": "JetBrains Mono"
+  },
+  "animation": {
+    "duration": 12,
+    "build": 3.6,
+    "hold": 6.4,
+    "clear": 2
+  },
+  "layout": {
+    "fullWidth": 1280,
+    "halfWidth": 630,
+    "socialWidth": 292,
+    "headerHeight": 420,
+    "aboutHeight": 620,
+    "stackHeight": 540,
+    "statsHeight": 390,
+    "languagesHeight": 390,
+    "streakHeight": 340,
+    "projectsHeadingHeight": 72,
+    "projectHeight": 248,
+    "socialHeight": 84,
+    "footerHeight": 150
+  },
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "grid": 40
+  }
+}
