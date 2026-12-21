@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T09:33:13.698Z",
+  "fetchedAt": "2026-12-21T10:52:18.333Z",
   "username": "prshnt-4",
   "source": "graphql",
   "sample": false,
@@ -9,11 +9,11 @@
     "login": "prshnt-4",
     "name": null,
     "followers": 7,
-    "publicRepos": 12
+    "publicRepos": 13
   },
   "lifetime": {
     "label": "Lifetime public account totals",
-    "publicRepos": 12,
+    "publicRepos": 13,
     "stars": 1,
     "followers": 7,
     "pullRequests": 4,
@@ -21,10 +21,10 @@
   },
   "lastYear": {
     "label": "Last 12 months",
-    "commits": 59,
+    "commits": 64,
     "pullRequests": 4,
     "issues": 0,
-    "totalContributions": 76
+    "totalContributions": 82
   },
   "languages": [
     {
@@ -39,27 +39,27 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 663609,
+      "bytes": 680663,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "bytes": 122215,
+      "bytes": 286883,
       "color": "#3572A5"
     },
     {
       "name": "C",
-      "bytes": 94297,
+      "bytes": 94763,
       "color": "#555555"
     },
     {
       "name": "CSS",
-      "bytes": 43325,
+      "bytes": 44372,
       "color": "#663399"
     },
     {
       "name": "HTML",
-      "bytes": 8697,
+      "bytes": 9057,
       "color": "#e34c26"
     },
     {
@@ -68,14 +68,14 @@
       "color": "#89e051"
     },
     {
+      "name": "Rust",
+      "bytes": 2599,
+      "color": "#dea584"
+    },
+    {
       "name": "CMake",
       "bytes": 838,
       "color": "#DA3434"
-    },
-    {
-      "name": "Rust",
-      "bytes": 210,
-      "color": "#dea584"
     }
   ],
   "repos": [
@@ -174,6 +174,14 @@
       "stars": 0,
       "language": "C",
       "languageColor": "#555555"
+    },
+    {
+      "name": "Interview-question-GenAi",
+      "url": "https://github.com/prshnt-4/Interview-question-GenAi",
+      "description": null,
+      "stars": 0,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
     }
   ],
   "calendar": [
@@ -1635,7 +1643,11 @@
     },
     {
       "date": "2026-12-20",
-      "count": 3
+      "count": 9
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
     }
   ]
 }
