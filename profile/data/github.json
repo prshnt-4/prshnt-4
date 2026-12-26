@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T10:47:41.603Z",
+  "fetchedAt": "2026-12-26T10:18:01.540Z",
   "username": "prshnt-4",
   "source": "graphql",
   "sample": false,
@@ -190,10 +190,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-25",
-      "count": 0
-    },
     {
       "date": "2025-12-26",
       "count": 0
@@ -1652,6 +1648,10 @@
     },
     {
       "date": "2026-12-25",
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
       "count": 0
     }
   ]
