@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T11:51:48.894Z",
+  "fetchedAt": "2026-12-29T11:18:50.742Z",
   "username": "prshnt-4",
   "source": "graphql",
   "sample": false,
@@ -9,11 +9,11 @@
     "login": "prshnt-4",
     "name": null,
     "followers": 7,
-    "publicRepos": 13
+    "publicRepos": 14
   },
   "lifetime": {
     "label": "Lifetime public account totals",
-    "publicRepos": 13,
+    "publicRepos": 14,
     "stars": 1,
     "followers": 7,
     "pullRequests": 4,
@@ -21,10 +21,10 @@
   },
   "lastYear": {
     "label": "Last 12 months",
-    "commits": 77,
+    "commits": 81,
     "pullRequests": 4,
     "issues": 0,
-    "totalContributions": 95
+    "totalContributions": 100
   },
   "languages": [
     {
@@ -39,12 +39,12 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 742163,
+      "bytes": 743163,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "bytes": 507545,
+      "bytes": 536526,
       "color": "#3572A5"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "Rust",
-      "bytes": 16690,
+      "bytes": 25147,
       "color": "#dea584"
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "name": "SCSS",
-      "bytes": 1221,
+      "bytes": 1222,
       "color": "#c6538c"
     },
     {
@@ -187,13 +187,17 @@
       "stars": 0,
       "language": "JavaScript",
       "languageColor": "#f1e05a"
+    },
+    {
+      "name": "AstroRefine",
+      "url": "https://github.com/prshnt-4/AstroRefine",
+      "description": "Scientific Python toolkit for intelligent astronomical image artifact detection and restoration",
+      "stars": 0,
+      "language": "Python",
+      "languageColor": "#3572A5"
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-28",
-      "count": 0
-    },
     {
       "date": "2025-12-29",
       "count": 0
@@ -1652,6 +1656,10 @@
     },
     {
       "date": "2026-12-28",
+      "count": 5
+    },
+    {
+      "date": "2026-12-29",
       "count": 0
     }
   ]
